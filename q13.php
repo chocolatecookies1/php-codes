@@ -1,0 +1,13 @@
+<?php
+// Q13: WAP to demonstrate comparison operators.
+var_dump(5>2,5==2,5!=2);
+ echo "<br>";
+
+echo "Program written and executed by Soumil Rawat of BCA 6 Morning, ERP: 0231BCA032";
+?>
+
+
+
+
+
+
